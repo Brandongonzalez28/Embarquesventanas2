@@ -1,0 +1,26 @@
+body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #1a1a1a; color: #eee; }
+.header { background: #2d2d2d; padding: 1rem 2rem; display: flex; justify-content: space-between; border-bottom: 3px solid #4caf50; }
+#reloj { font-size: 3rem; color: #4caf50; font-family: monospace; }
+
+.form-container { background: #333; padding: 25px; margin: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; }
+.input-group { display: flex; gap: 15px; align-items: center; }
+input { padding: 12px; border-radius: 6px; border: 1px solid #444; background: #222; color: white; font-size: 1rem; }
+
+.botones-accion button { padding: 12px 25px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; color: white; }
+#btnEntrada { background: #2e7d32; margin-right: 5px; }
+#btnSalida { background: #1565c0; }
+
+.table-wrapper { padding: 0 20px; }
+table { width: 100%; border-collapse: collapse; background: #2d2d2d; border-radius: 8px; overflow: hidden; }
+th { background: #444; padding: 15px; color: #4caf50; text-align: left; }
+td { padding: 15px; border-bottom: 1px solid #383838; }
+
+.fila-retraso { background: rgba(255, 82, 82, 0.05); }
+.txt-alerta { color: #ff5252; font-weight: bold; }
+.txt-ok { color: #69f0ae; }
+
+.badge { padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
+.entrada { background: #2e7d32; }
+.salida { background: #1565c0; }
+
+.actions button { padding: 8px 15px; border-radius: 4px; border: none; color: white; cursor: pointer; margin-left: 10px; }
